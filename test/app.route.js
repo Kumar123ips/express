@@ -90,7 +90,7 @@ describe('app.route', function(){
       var route = app.route('/foo')
 
       route.all(function createError (req, res, next) {
-        return Promise.reject()
+        return Promise.reject() // NOSONAR - intentionally rejecting without a value
       })
 
       route.all(function helloWorld (req, res) {
