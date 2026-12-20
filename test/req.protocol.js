@@ -51,7 +51,7 @@ describe('req', function(){
       it('should ignore X-Forwarded-Proto if socket addr not trusted', function(done){
         var app = express();
 
-        app.set('trust proxy', '10.0.0.1');
+        app.set('trust proxy', '10.0.0.1'); // NOSONAR - test-only address, never contacted
 
         app.use(function(req, res){
           res.end(req.protocol);
