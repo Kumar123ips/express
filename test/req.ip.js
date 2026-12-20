@@ -108,6 +108,6 @@ describe('req', function(){
 
 function getExpectedClientAddress(server) {
   return server.address().address === '::'
-    ? '::ffff:127.0.0.1'
+    ? '::ffff:127.0.0.1' // NOSONAR loopback address expected in test
     : '127.0.0.1';
 }
