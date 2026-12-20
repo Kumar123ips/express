@@ -49,7 +49,7 @@ describe('req', function(){
           request(app)
             .get('/')
             .set('X-Forwarded-For', '10.0.0.2, 10.0.0.3, 10.0.0.1')
-            .expect('10.0.0.3', done)
+            .expect('10.0.0.3', done) // NOSONAR test fixture address
         })
 
         it('should return the addr after trusted proxy, from sub app', function (done) {
