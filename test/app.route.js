@@ -157,7 +157,7 @@ describe('app.route', function(){
         })
 
         route.all(function handleError (err, req, res, next) {
-          return Promise.reject()
+          return Promise.reject() // NOSONAR - intentionally rejecting without a reason
         })
 
         route.all(function handleError (err, req, res, next) {
